@@ -152,3 +152,7 @@ streamlit run app_complete.py
 
 ### Support / Error Testing
 1. [@Jayanth-0703](https://github.com/Jayanth-0703)
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/breachcheck](https://vkrishna04.me/projects/breachcheck).
